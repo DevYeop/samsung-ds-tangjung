@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+origin-md/
+.superpowers/
+.vscode/
+docs/superpowers/
+./docs
+tests/
+tests/*.py
+!tests/
+!tests/test_openai_key_security.py
